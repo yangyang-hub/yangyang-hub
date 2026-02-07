@@ -15,7 +15,6 @@
 - ⛓️ Building on both **EVM (Solidity/Foundry)** and **Solana (Anchor/Rust)** ecosystems
 - 🏗️ Experienced in **DeFi protocols** (Flash Loans, Cross-DEX Atomic Arbitrage, AMM) and **NFT applications**
 - 🤖 Passionate about **AI × Blockchain** — integrating LLMs into on-chain trading and analytics systems
-- 🎓 B.S. in Computer Science — Nanjing University of Aeronautics and Astronautics (NUAA)
 
 ---
 
